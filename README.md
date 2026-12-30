@@ -39,17 +39,23 @@ ln -s "$PWD/skill-builder/skills/skill-builder" "$HOME/.agents/skills/skill-buil
 
 **Windows PowerShell**
 
+В некоторых версиях Codex ссылка на весь каталог в Windows не попадает в список скилов. Для обычной установки скопируй каталог в профиль.
+
 ```powershell
 git clone https://github.com/filosofer90/skill-builder.git
 $skills = Join-Path $HOME '.agents/skills'
 New-Item -ItemType Directory -Path $skills -Force | Out-Null
 $source = (Resolve-Path './skill-builder/skills/skill-builder').Path
-New-Item -ItemType Junction -Path (Join-Path $skills 'skill-builder') -Target $source
+$target = Join-Path $skills 'skill-builder'
+if (Test-Path -LiteralPath $target) { throw 'Каталог уже существует' }
+Copy-Item -LiteralPath $source -Destination $target -Recurse
 ```
 
-Открой новую сессию Codex и вызови `$skill-builder`. Для обновления выполни `git pull --ff-only` в клоне.
+Открой новую сессию Codex и вызови `$skill-builder`. Для обновления выполни `git pull --ff-only` в клоне. Если установил копию, сначала сохрани свои изменения и замени копию обновлённой папкой.
 
-Чтобы Claude Code и Codex работали с одним клоном, создай такую же ссылку в `~/.claude/skills/skill-builder`. В этом случае пропусти установку через маркетплейс Claude, иначе получишь две команды.
+**Один источник для двух клиентов.** Чтобы Claude Code использовал установленный в Codex скил, подключи `~/.claude/skills/skill-builder` к `~/.agents/skills/skill-builder` через ссылку на каталог. В этом случае пропусти установку через маркетплейс Claude, иначе получишь две команды.
+
+Если для разработки используешь жёсткую ссылку на `SKILL.md` в Windows, проверь её после обновления. Git и некоторые редакторы заменяют файл целиком. В этом случае ссылку нужно создать заново. Команда `fsutil hardlink list` с путём к файлу показывает, какие имена относятся к одному файлу.
 
 ## Примеры
 
