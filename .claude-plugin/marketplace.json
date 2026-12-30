@@ -11,7 +11,7 @@
   "plugins": [
     {
       "name": "skill-builder",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Turn session experience into reusable skills, validate them, compare results and build .skill archives.",
       "license": "Apache-2.0",
       "keywords": [
