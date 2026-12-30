@@ -1,0 +1,20 @@
+{
+  "name": "skill-builder",
+  "version": "1.0.0",
+  "description": "Turn session experience into reusable skills, validate them, compare results and build .skill archives.",
+  "license": "Apache-2.0",
+  "keywords": [
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "evals",
+    "russian"
+  ],
+  "author": {
+    "name": "filosofer90",
+    "url": "https://github.com/filosofer90"
+  },
+  "homepage": "https://github.com/filosofer90/skill-builder",
+  "repository": "https://github.com/filosofer90/skill-builder",
+  "skills": "./skills/skill-builder/"
+}

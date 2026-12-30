@@ -1,0 +1,15 @@
+Skill Builder
+https://github.com/filosofer90/skill-builder
+
+Derived from Anthropic's Skill Creator
+https://github.com/anthropics/skills/tree/main/skills/skill-creator
+Copyright 2026 Anthropic, PBC.
+Distributed under the Apache License, Version 2.0.
+
+Adapted by filosofer90. Changes include Russian workflow instructions,
+session-to-skill guidance, portable examples, validation, packaging,
+Windows support, tests and Claude Code plugin metadata.
+
+Workflow reference: OpenAI Skill Creator (Apache-2.0)
+https://github.com/openai/skills/tree/main/skills/.system/skill-creator
+No OpenAI scripts are bundled. This is an independent adaptation.

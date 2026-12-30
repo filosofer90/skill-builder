@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "skill-builder",
+  "owner": {
+    "name": "filosofer90",
+    "url": "https://github.com/filosofer90"
+  },
+  "metadata": {
+    "description": "Turn session experience into reusable skills, validate them, compare results and build .skill archives."
+  },
+  "plugins": [
+    {
+      "name": "skill-builder",
+      "version": "1.0.0",
+      "description": "Turn session experience into reusable skills, validate them, compare results and build .skill archives.",
+      "license": "Apache-2.0",
+      "keywords": [
+        "agent-skills",
+        "claude-code",
+        "codex",
+        "evals",
+        "russian"
+      ],
+      "source": "./"
+    }
+  ]
+}
